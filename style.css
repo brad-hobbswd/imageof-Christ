@@ -23,3 +23,26 @@
 .read-link{font:.7rem Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold2)}
 .conclusion-entry{border-color:rgba(224,197,142,.4)}
 @media(max-width:720px){.landing-inner{grid-template-columns:1fr;gap:35px;text-align:center}.book-cover{width:min(72vw,290px);max-height:420px}.landing-description{margin-left:auto;margin-right:auto}.landing-hero{padding:48px 20px 55px}.landing-copy .ornament{margin:18px auto}.contents-entry{padding:21px 20px}}
+
+
+/* Dedicated publication page */
+.book-page{max-width:1080px;margin:0 auto;padding:38px 25px 80px}
+.book-showcase{display:grid;grid-template-columns:minmax(240px,390px) minmax(0,1fr);gap:clamp(40px,7vw,90px);align-items:center;padding:38px 0 72px}
+.book-art{display:flex;justify-content:center;align-items:center}
+.publication-cover{display:block;width:min(100%,360px);height:auto;max-height:560px;object-fit:contain;border:1px solid rgba(224,197,142,.35);box-shadow:0 24px 65px rgba(0,0,0,.55)}
+.book-details h1{font-size:clamp(2.8rem,6vw,5rem);font-weight:400;line-height:1.08;letter-spacing:.05em;text-transform:uppercase;color:var(--gold2);margin:16px 0}
+.book-subtitle{font-size:1.15rem;font-style:italic;color:#e3d8c5;line-height:1.55}
+.book-author{font:.75rem Arial,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);margin:24px 0}
+.book-description{color:var(--muted);max-width:570px}
+.book-overview{border-top:1px solid var(--line);padding:55px 0 48px;text-align:center}
+.book-overview h2,.book-closing h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:400;color:var(--gold2);margin:12px auto 30px;max-width:760px}
+.book-chapters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left}
+.book-chapters a{display:block;padding:23px 24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(198,166,106,.07),rgba(255,255,255,.012))}
+.book-chapters a:hover{border-color:var(--gold);text-decoration:none}
+.book-chapters span,.book-chapters small{display:block;font-family:Arial,sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.book-chapters strong{display:block;font:normal 1.3rem Georgia,serif;color:var(--ink);margin:10px 0}
+.book-chapters small{font-size:.78rem;letter-spacing:0;text-transform:none;color:var(--muted);line-height:1.6}
+.book-closing{text-align:center;border-top:1px solid var(--line);padding:42px 12px 0}
+.book-closing h2{margin-bottom:14px}
+.book-closing p{color:var(--muted)}
+@media(max-width:720px){.book-showcase{grid-template-columns:1fr;gap:34px;text-align:center;padding-top:20px}.publication-cover{width:min(72vw,300px);max-height:450px}.book-details .ornament{margin:20px auto}.book-description{margin-left:auto;margin-right:auto}.book-chapters{grid-template-columns:1fr}.book-page{padding:28px 20px 60px}}
