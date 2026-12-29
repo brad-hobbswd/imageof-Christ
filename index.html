@@ -32,7 +32,7 @@
         Made in His Image
       </a>
 
-      <nav class="nav" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="book.html">The Book</a><a href="contents.html">Study Guide</a><details class="nav-dropdown"><summary>Chapters</summary><div class="nav-menu"><a href="chapter-1.html">Chapter 1</a><a href="chapter-2.html">Chapter 2</a><a href="chapter-3.html">Chapter 3</a><a href="chapter-4.html">Chapter 4</a></div></details><a href="contact.html">Contact</a>
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span><span></span></button>\n      <nav class="nav" id="primary-navigation" aria-label="Main navigation"><a href="index.html" aria-current="page">Home</a><a href="book.html">The Book</a><a href="contents.html">Study Guide</a><details class="nav-dropdown"><summary>Chapters</summary><div class="nav-menu"><a href="chapter-1.html">Chapter 1</a><a href="chapter-2.html">Chapter 2</a><a href="chapter-3.html">Chapter 3</a><a href="chapter-4.html">Chapter 4</a></div></details><a href="contact.html">Contact</a>
       <a href="conclude.html">Conclusion</a></nav>
 
     </div>
@@ -178,5 +178,31 @@
   </div>
 </footer>
 
-</body>
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+  const button=document.querySelector(".nav-toggle");
+  const nav=document.querySelector(".nav");
+  if(!button||!nav)return;
+  button.addEventListener("click",function(){
+    const open=button.getAttribute("aria-expanded")==="true";
+    button.setAttribute("aria-expanded",String(!open));
+    button.setAttribute("aria-label",open?"Open navigation":"Close navigation");
+    nav.classList.toggle("is-open",!open);
+  });
+  nav.querySelectorAll("a").forEach(function(link){
+    link.addEventListener("click",function(){
+      nav.classList.remove("is-open");
+      button.setAttribute("aria-expanded","false");
+      button.setAttribute("aria-label","Open navigation");
+    });
+  });
+  document.addEventListener("keydown",function(event){
+    if(event.key==="Escape"){
+      nav.classList.remove("is-open");
+      button.setAttribute("aria-expanded","false");
+      button.setAttribute("aria-label","Open navigation");
+    }
+  });
+});
+</script>\n</body>
 </html>
